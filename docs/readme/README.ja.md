@@ -20,7 +20,7 @@
 ## クイックスタート
 
 ```bash
-npx no-3am scan .
+npx github:madireis/no-3am scan .
 npx skills add madireis/no-3am
 ```
 

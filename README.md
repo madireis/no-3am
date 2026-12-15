@@ -33,7 +33,7 @@
   <a href="#before--after"><strong>Before / After</strong></a> ·
   <a href="#benchmarks"><strong>Benchmarks</strong></a> ·
   <a href="#multi-agent-hooks--mcp"><strong>Hooks &amp; MCP</strong></a> ·
-  <a href="site/index.html"><strong>Website</strong></a>
+  <a href="https://madireis.github.io/no-3am/"><strong>Website</strong></a>
 </p>
 
 <picture>
@@ -59,13 +59,13 @@ Prompts alone aren't enough—models forget rules halfway through a long session
 
 ```bash
 # Scan current repository (exits non-zero on critical/high hazards)
-npx no-3am scan .
+npx github:madireis/no-3am scan .
 
 # Machine-readable JSON output for coding agents & CI
-npx no-3am scan . --json
+npx github:madireis/no-3am scan . --json
 
 # Live anti-slopsquatting check against the npm registry
-npx no-3am verify-packages .
+npx github:madireis/no-3am verify-packages .
 ```
 
 ### Install hooks & skills across 12+ coding agents
@@ -83,7 +83,7 @@ codex plugin marketplace add madireis/no-3am
 codex plugin add no-3am@no-3am
 
 # Register MCP server
-claude mcp add no-3am -- npx -y no-3am mcp
+claude mcp add no-3am -- npx -y github:madireis/no-3am mcp
 ```
 
 Native rule files are also bundled directly in the repo root for **Cursor** (`.cursor/rules/`), **Windsurf** (`.windsurf/rules/`), **Cline/Roo** (`.clinerules/`), **Kiro** (`.kiro/steering/`), and **OpenCode** (`.opencode/`).
@@ -128,7 +128,7 @@ Native rule files are also bundled directly in the repo root for **Cursor** (`.c
 
 ## Multi-Agent Hooks & MCP
 
-* **Claude Code `PostToolUse` Hook** ([`hooks/claude-hooks.json`](hooks/claude-hooks.json)): automatically runs `npx -y no-3am hook` after every `Edit`, `Write`, or `MultiEdit`, reading the edited file path from hook stdin JSON and blocking critical/high hazards before the next turn.
+* **Claude Code `PostToolUse` Hook** ([`hooks/claude-hooks.json`](hooks/claude-hooks.json)): automatically runs `npx -y github:madireis/no-3am hook` after every `Edit`, `Write`, or `MultiEdit`, reading the edited file path from hook stdin JSON and blocking critical/high hazards before the next turn.
 * **MCP Server (`no-3am mcp`)**: exposes `no3am_scan`, `no3am_check_snippet`, `no3am_rules`, and `no3am_verify_packages` over zero-dependency stdio JSON-RPC 2.0.
 
 ---
