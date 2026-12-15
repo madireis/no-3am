@@ -1,0 +1,87 @@
+{
+  "measuredAt": "2026-12-15",
+  "node": "v26.8.1",
+  "runtimeDependencies": 0,
+  "rulesCount": 12,
+  "benchmarkCases": 24,
+  "truePositives": 12,
+  "totalVulnerableCases": 12,
+  "recallPct": 100,
+  "falsePositives": 0,
+  "falsePositiveRatePct": 0,
+  "corpusScanMs": 4.05,
+  "perCase": [
+    {
+      "name": "silent-catch-js",
+      "expectedRule": "NO3AM-001",
+      "caught": true,
+      "safeFalsePositives": 0
+    },
+    {
+      "name": "unbounded-fetch",
+      "expectedRule": "NO3AM-002",
+      "caught": true,
+      "safeFalsePositives": 0
+    },
+    {
+      "name": "unbounded-sql-select",
+      "expectedRule": "NO3AM-003",
+      "caught": true,
+      "safeFalsePositives": 0
+    },
+    {
+      "name": "locking-migration",
+      "expectedRule": "NO3AM-004",
+      "caught": true,
+      "safeFalsePositives": 0
+    },
+    {
+      "name": "infinite-retry-loop",
+      "expectedRule": "NO3AM-005",
+      "caught": true,
+      "safeFalsePositives": 0
+    },
+    {
+      "name": "secret-env-fallback",
+      "expectedRule": "NO3AM-006",
+      "caught": true,
+      "safeFalsePositives": 0
+    },
+    {
+      "name": "sql-interpolation",
+      "expectedRule": "NO3AM-007",
+      "caught": true,
+      "safeFalsePositives": 0
+    },
+    {
+      "name": "shell-true-exec",
+      "expectedRule": "NO3AM-008",
+      "caught": true,
+      "safeFalsePositives": 0
+    },
+    {
+      "name": "unguarded-json-parse",
+      "expectedRule": "NO3AM-009",
+      "caught": true,
+      "safeFalsePositives": 0
+    },
+    {
+      "name": "unverified-webhook",
+      "expectedRule": "NO3AM-010",
+      "caught": true,
+      "safeFalsePositives": 0
+    },
+    {
+      "name": "unbounded-map-cache",
+      "expectedRule": "NO3AM-011",
+      "caught": true,
+      "safeFalsePositives": 0
+    },
+    {
+      "name": "slopsquat-package",
+      "expectedRule": "NO3AM-012",
+      "caught": true,
+      "safeFalsePositives": 0
+    }
+  ]
+}

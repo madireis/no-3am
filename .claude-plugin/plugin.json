@@ -1,0 +1,22 @@
+﻿{
+    "name":  "no-3am",
+    "version":  "1.0.0",
+    "description":  "Makes your AI agent code like the engineer holding the 3 AM pager.",
+    "author":  {
+                   "name":  "madireis",
+                   "url":  "https://github.com/madireis"
+               },
+    "homepage":  "https://github.com/madireis/no-3am",
+    "repository":  "https://github.com/madireis/no-3am",
+    "license":  "MIT",
+    "keywords":  [
+                     "agent-skills",
+                     "claude-code",
+                     "codex",
+                     "cursor",
+                     "mcp"
+                 ],
+    "hooks":  [
+                  "./hooks/claude-hooks.json"
+              ]
+}

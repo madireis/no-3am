@@ -1,0 +1,59 @@
+{
+  "name": "no-3am",
+  "version": "1.0.0",
+  "type": "module",
+  "mcpName": "io.github.madireis/no-3am",
+  "description": "Makes your AI agent code like the engineer holding the 3 AM pager. Deterministic pre-merge guardrail hooks, anti-slopsquatting scanner & MCP server for 12+ coding agents.",
+  "license": "MIT",
+  "bin": {
+    "no-3am": "./bin/no-3am.mjs"
+  },
+  "main": "./src/scanner.mjs",
+  "files": [
+    "bin",
+    "src",
+    "hooks",
+    "skills",
+    "plugin.json",
+    ".claude-plugin",
+    ".codex-plugin",
+    ".cursor",
+    ".windsurf",
+    ".clinerules",
+    ".kiro",
+    ".opencode",
+    ".agents",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/no-3am.test.mjs",
+    "bench": "node benchmarks/run-bench.mjs",
+    "scan": "node bin/no-3am.mjs scan src"
+  },
+  "keywords": [
+    "ai-agents",
+    "claude-code",
+    "claude-code-hooks",
+    "claude-code-plugin",
+    "codex",
+    "cursor-rules",
+    "windsurf",
+    "opencode",
+    "mcp",
+    "sre",
+    "reliability",
+    "production-readiness",
+    "slopsquatting",
+    "guardrails"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/madireis/no-3am.git"
+  },
+  "homepage": "https://madireis.github.io/no-3am/",
+  "dependencies": {}
+}

@@ -1,0 +1,8 @@
+---
+description: Makes your AI agent code like the engineer holding the 3 AM pager.
+alwaysApply: false
+---
+
+# no-3am
+
+Follow the instructions in `skills/no-3am/SKILL.md` when working with no-3am tasks.

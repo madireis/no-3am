@@ -1,0 +1,10 @@
+{
+  "name": "no-3am",
+  "version": "1.0.0",
+  "description": "Makes your AI agent code like the engineer holding the 3 AM pager.",
+  "repository": "https://github.com/madireis/no-3am",
+  "license": "MIT",
+  "skills": [
+    "./skills/no-3am"
+  ]
+}

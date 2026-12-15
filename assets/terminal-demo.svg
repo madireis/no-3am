@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="310" viewBox="0 0 860 310" fill="none" role="img" aria-label="no-3am — preventive 3 AM pager guardrails for coding agents">
+  <style>
+    text {
+      font-family: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 14px;
+    }
+    .cursor {
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+    
+      .l0 { opacity: 0; animation: show-l0 9.2s linear infinite; }
+      @keyframes show-l0 {
+        0%, 2.17% { opacity: 0; }
+        3.37%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l1 { opacity: 0; animation: show-l1 9.2s linear infinite; }
+      @keyframes show-l1 {
+        0%, 9.78% { opacity: 0; }
+        10.98%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l2 { opacity: 0; animation: show-l2 9.2s linear infinite; }
+      @keyframes show-l2 {
+        0%, 16.30% { opacity: 0; }
+        17.50%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l3 { opacity: 0; animation: show-l3 9.2s linear infinite; }
+      @keyframes show-l3 {
+        0%, 22.83% { opacity: 0; }
+        24.03%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l4 { opacity: 0; animation: show-l4 9.2s linear infinite; }
+      @keyframes show-l4 {
+        0%, 29.35% { opacity: 0; }
+        30.55%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l5 { opacity: 0; animation: show-l5 9.2s linear infinite; }
+      @keyframes show-l5 {
+        0%, 40.22% { opacity: 0; }
+        41.42%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l6 { opacity: 0; animation: show-l6 9.2s linear infinite; }
+      @keyframes show-l6 {
+        0%, 51.09% { opacity: 0; }
+        52.29%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l7 { opacity: 0; animation: show-l7 9.2s linear infinite; }
+      @keyframes show-l7 {
+        0%, 58.70% { opacity: 0; }
+        59.90%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+  </style>
+  <rect x="0.5" y="0.5" width="859" height="309" rx="14" fill="#0b101b" stroke="#1e293b" />
+  <path d="M1 14C1 6.82 6.82 1 14 1H846C853.18 1 859 6.82 859 14V40H1V14Z" fill="#111827" />
+  <line x1="1" y1="40.5" x2="859" y2="40.5" stroke="#1e293b" />
+  <circle cx="24" cy="20" r="6" fill="#ef4444" />
+  <circle cx="44" cy="20" r="6" fill="#f59e0b" />
+  <circle cx="64" cy="20" r="6" fill="#22c55e" />
+  <text x="430" y="25" text-anchor="middle" fill="#94a3b8" font-size="12.5">no-3am — preventive 3 AM pager guardrails for coding agents</text>
+  <g class="l0"><text x="26" y="78" fill="#34d399" font-weight="700">$</text><text x="44" y="78" fill="#f8fafc" font-weight="600">npx no-3am scan ./api</text></g>
+  <g class="l1"><text x="26" y="104" fill="#f87171">[CRITICAL] NO3AM-001 api/orders.js:14 — Silent error swallowing (catch (e) {})</text></g>
+  <g class="l2"><text x="26" y="130" fill="#fbbf24">[HIGH    ] NO3AM-002 api/billing.js:8 — fetch() missing AbortSignal.timeout()</text></g>
+  <g class="l3"><text x="26" y="156" fill="#f87171">[CRITICAL] NO3AM-006 auth/jwt.js:3   — Hardcoded JWT_SECRET env fallback</text></g>
+  <g class="l4"><text x="26" y="182" fill="#f87171">[CRITICAL] NO3AM-012 package.json:9  — Slopsquatted package: stripe-webhook-verify</text></g>
+  <g class="l5"><text x="26" y="208" fill="#94a3b8">  -&gt; Agent auto-fixes all 4 findings via no-3am MCP...</text></g>
+  <g class="l6"><text x="26" y="234" fill="#34d399" font-weight="700">$</text><text x="44" y="234" fill="#f8fafc" font-weight="600">npx no-3am scan ./api</text></g>
+  <g class="l7"><text x="26" y="260" fill="#34d399">✓ Sleep tight. Zero 3 AM production hazards detected (3.46ms).</text></g>
+  <rect class="cursor" x="26" y="273" width="9" height="16" rx="2" fill="#34d399" />
+</svg>

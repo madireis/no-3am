@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>no-3am — Makes Your AI Agent Code Like It Holds the 3 AM Pager</title>
+  <style>
+    :root { --bg:#090d16; --surface:#111827; --border:rgba(148,163,184,0.16); --text:#f8fafc; --muted:#94a3b8; --accent:#f43f5e; --green:#34d399; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:Inter,system-ui,sans-serif; line-height:1.6; }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 24px 64px; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:22px 0; border-bottom:1px solid var(--border); }
+    header img { height:40px; }
+    .btn { background:var(--accent); color:#fff; font-weight:700; padding:10px 18px; border-radius:10px; text-decoration:none; font-size:14px; }
+    .hero { text-align:center; padding:60px 0 36px; }
+    h1 { font-size:clamp(36px,5.4vw,58px); font-weight:800; letter-spacing:-0.04em; line-height:1.08; }
+    .hero p { color:var(--muted); max-width:650px; margin:18px auto 28px; font-size:18.5px; }
+    .cmd { display:inline-block; background:var(--surface); border:1px solid var(--border); padding:14px 24px; border-radius:12px; font-family:monospace; color:var(--green); font-size:15px; }
+    .frame { margin:34px 0; border-radius:16px; overflow:hidden; border:1px solid var(--border); }
+    .frame img { width:100%; display:block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="../assets/logo-dark.svg" alt="no-3am" />
+      <a class="btn" href="https://github.com/madireis/no-3am">Star on GitHub</a>
+    </header>
+    <section class="hero">
+      <h1>Your agent sleeps through the outage.<br />You carry the 3 AM pager.</h1>
+      <p>Deterministic pre-merge guardrail hooks, anti-slopsquatting scanner, and MCP server for Claude Code, Codex, Cursor, Windsurf, Cline, Kiro, and OpenCode.</p>
+      <div class="cmd">$ npx no-3am scan .</div>
+      <div class="frame"><img src="../assets/hero-dark.png" alt="no-3am KPI hero" /></div>
+      <div class="frame"><img src="../assets/terminal-demo.svg" alt="no-3am terminal demo" /></div>
+    </section>
+  </div>
+</body>
+</html>

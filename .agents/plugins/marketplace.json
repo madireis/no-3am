@@ -1,0 +1,17 @@
+{
+  "name": "no-3am",
+  "owner": {
+    "name": "madireis",
+    "url": "https://github.com/madireis"
+  },
+  "plugins": [
+    {
+      "name": "no-3am",
+      "description": "Makes your AI agent code like the engineer holding the 3 AM pager.",
+      "source": "./",
+      "skills": [
+        "./skills/no-3am"
+      ]
+    }
+  ]
+}
