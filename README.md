@@ -145,6 +145,17 @@ Reproduce locally with `npm run bench` ([`benchmarks/results.json`](benchmarks/r
 | **False positive rate** | **0.0% (0 / 12)** |
 | **Full 24-case scan time** | **< 5 ms** |
 
+## Try on Glama
+
+You can inspect [no-3am on Glama](https://glama.ai/mcp/servers/@madireis/no-3am) before installing locally to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
+<a href="https://glama.ai/mcp/servers/@madireis/no-3am">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@madireis/no-3am/badge" alt="no-3am MCP server" />
+</a>
+
 ## License
 
 [MIT](LICENSE)
