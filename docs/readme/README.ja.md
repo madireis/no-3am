@@ -16,6 +16,8 @@
 </p>
 
 </div>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-madireis-no-3am-1f826401/badge.svg)](https://www.tensorblock.co/mcp/servers/github-madireis-no-3am-1f826401)
+
 
 ## クイックスタート
 
